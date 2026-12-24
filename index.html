@@ -1,20 +1,60 @@
 <!doctype html>
 <html lang="en">
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Kumaraguru V S</title>
-  <style>
-    body { margin: 0; background: #faf9f5; color: #192a34; font-family: system-ui, sans-serif; }
-    main { max-width: 48rem; margin: 24vh auto; padding: 2rem; }
-    h1 { font: 500 clamp(3rem, 9vw, 6rem)/1.1 Georgia, serif; margin: 0 0 2rem; }
-    a { color: #174f65; text-underline-offset: .25em; }
-  </style>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Kumaraguru V S | Résumé</title>
+<style>
+* { box-sizing: border-box; }
+body { margin: 0; background: #faf9f5; color: #20322e; font: 1rem/1.65 system-ui, sans-serif; }
+main { max-width: 62rem; margin: auto; padding: clamp(1.3rem, 5vw, 4rem); }
+header { border-top: 5px solid #23564d; padding: 2rem 0; }
+h1, h2 { font-family: Georgia, serif; font-weight: 500; line-height: 1.1; }
+h1 { font-size: clamp(3rem, 8vw, 5.6rem); letter-spacing: -.045em; margin: .2em 0; }
+h2 { font-size: 1.8rem; margin: 0; }
+h3 { line-height: 1.35; margin: 0; font-size: 1.13rem; }
+a { color: #17594d; text-underline-offset: .2em; }
+nav, address { display: flex; flex-wrap: wrap; gap: .5rem 1.4rem; font-style: normal; }
+nav { font-size: .9rem; margin-bottom: 2rem; }
+section { border-top: 1px solid #c1cdc5; padding: 2rem 0; display: grid; grid-template-columns: 11rem minmax(0,1fr); gap: 1.4rem; }
+article + article { margin-top: 1.6rem; }
+p, ul { margin: .4rem 0; }
+ul { padding-left: 1.15rem; }
+li + li { margin-top: .35rem; }
+.meta { color: #49645b; font-size: .92rem; }
+dl { margin: 0; } dt { font-weight: 650; } dd { margin: 0 0 .7rem; }
+@media(max-width: 620px) { section { grid-template-columns: 1fr; gap: 1rem; } }
+</style>
 </head>
 <body>
-  <main>
-    <h1>Kumaraguru V S</h1>
-    <a href="https://github.com/KUMARAGURU-V-S">View my GitHub profile</a>
-  </main>
+<main>
+<header>
+<h1>Kumaraguru V S</h1>
+<p>B.E. Computer Science and Engineering · Chennai Institute of Technology</p>
+<address><a href="mailto:kumaraguruprivate@gmail.com">Email me</a><a href="https://github.com/KUMARAGURU-V-S">GitHub profile</a></address>
+</header>
+<nav aria-label="Résumé sections"><a href="#experience">Experience</a><a href="#projects">Projects</a><a href="#skills">Skills</a><a href="#open-source">Open source</a></nav>
+<section><h2>Education</h2><div><h3>Chennai Institute of Technology</h3><p>B.E. Computer Science and Engineering</p><p class="meta">2024–2028 · CGPA 8.2/10</p></div></section>
+<section id="experience"><h2>Experience</h2><div>
+<article><h3>Government Internship · ICMR-NIE</h3><p class="meta">Dec 2025 – Jan 2026 · Next.js, PostgreSQL, Docker, Node.js, NextAuth</p>
+<p>Built a PHC data management platform for hospital operations and medical inventory. Implemented authentication and role-specific dashboards for doctors, patients, and nurses with NextAuth. Containerized the platform with Docker and optimized the PostgreSQL database structure.</p></article>
+<article><h3>Centre of Excellence Intern</h3><p class="meta">Nov 2025 – Dec 2025 · Flutter, Flask, Python, YOLOv11, LangChain, RAG</p>
+<p>Built a smart agriculture app for crop recommendations, yield prediction, and pest and disease detection. Used YOLOv11 to track cattle in live video feeds and built a voice-enabled chatbot using retrieval-augmented generation and LangChain for crop and seed guidance in India.</p></article></div></section>
+<section id="projects"><h2>Projects</h2><div>
+<article><h3>Enterprise GraphRAG &amp; Context Optimization Engine</h3><p class="meta">Python, TigerGraph, Gemini 2.5 Flash, Groq, Next.js</p><p>Organized 400+ SEC documents into a hierarchical graph in TigerGraph Savanna to reduce hallucinations in financial queries. Multi-hop retrieval reduced inference token consumption by 44.1%.</p></article>
+<article><h3>GroundedOps · AI Knowledge Retrieval System</h3><p>Built a serverless retrieval pipeline that grounds answers in internal documentation using Amazon S3, AWS Lambda, Amazon Bedrock (Amazon Nova), and S3 Vectors. Secured access with IAM, Amazon Cognito, and API Gateway, deployed with CloudFormation, and reduced costs using S3 Vectors.</p></article>
+<article><h3>Relivault · Blockchain-Based Disaster Relief Platform</h3><p>Used Next.js, TypeScript, Solidity, Polygon, and IPFS to track donations, claims, and relief payments. Smart contracts automated low-risk payouts and routed high-risk claims through NGO verification. Integrated Pinata for decentralized document storage.</p></article></div></section>
+<section id="skills"><h2>Technical skills</h2><dl>
+<dt>Languages</dt><dd>C, C++, Java, Python, JavaScript, TypeScript, SQL</dd>
+<dt>AI and machine learning</dt><dd>LLMs, Generative AI, RAG, LangChain, Hugging Face, TensorFlow, Scikit-Learn, NLP</dd>
+<dt>Web</dt><dd>React.js, Next.js, Node.js, Express.js, Tailwind CSS, GraphQL, REST APIs, HTML, CSS</dd>
+<dt>Databases</dt><dd>PostgreSQL, MongoDB, Firestore, MySQL</dd>
+<dt>Computer science</dt><dd>Data Structures &amp; Algorithms, DBMS, Operating Systems, OOP, Computer Networks</dd>
+</dl></section>
+<section><h2>Achievements</h2><ul><li>Won the TigerGraph GraphRAG Inference Hackathon ($250 prize).</li><li>Received an internship offer through the Codeathon 2.0 Industry Challenge hosted by Orchestro.ai.</li><li>Reached a LeetCode rating of 1841 with 600+ problems solved.</li></ul></section>
+<section id="open-source"><h2>Open source</h2><article><h3><a href="https://github.com/celzero/rethink-app">Rethink DNS + Firewall</a></h3><p>Fixed incorrect app icons in Android DNS logs when two apps shared a display name. Updated the Kotlin lookup to use the Android UID and verified the fix with regression and on-device tests.</p><a href="https://github.com/celzero/rethink-app/pull/3317">Merged pull request #3317</a></article></section>
+<section><h2>Certifications</h2><ul><li>AWS Certified Cloud Practitioner</li><li>AWS Certified AI Practitioner</li><li>Oracle AI Database Certified Foundations Associate</li><li>Oracle Cloud Infrastructure Certified AI Foundations Associate</li><li>Oracle Cloud Infrastructure Certified Foundations Associate</li></ul></section>
+</main>
 </body>
 </html>
+
